@@ -1,0 +1,57 @@
+# Environment & API secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Tooling, test & linter caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Local corpus, uploaded documents, processed caches & Qdrant vector DB
+data/raw/
+data/processed/
+data/qdrant/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & temporary files
+logs/
+*.log
+*.tmp
+
+# OS & editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+vectorstore
